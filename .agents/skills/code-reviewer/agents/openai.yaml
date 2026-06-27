@@ -1,0 +1,7 @@
+interface:
+  display_name: "Code Reviewer"
+  short_description: "Expert code review for quality, security, and maintainability"
+  brand_color: "#3B82F6"
+  default_prompt: "Use $code-reviewer to review recent changes for quality, security, and maintainability."
+policy:
+  allow_implicit_invocation: true

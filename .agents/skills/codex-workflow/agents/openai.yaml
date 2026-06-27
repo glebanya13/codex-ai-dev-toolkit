@@ -1,0 +1,7 @@
+interface:
+  display_name: "Codex Workflow"
+  short_description: "Codex AI Dev Toolkit maintenance workflow"
+  brand_color: "#0EA5E9"
+  default_prompt: "Use $codex-workflow to maintain or adapt the Codex AI Dev Toolkit."
+policy:
+  allow_implicit_invocation: true

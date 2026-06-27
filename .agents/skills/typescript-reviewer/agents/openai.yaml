@@ -1,0 +1,7 @@
+interface:
+  display_name: "TypeScript Reviewer"
+  short_description: "TypeScript/JavaScript review: type safety, async correctness, security"
+  brand_color: "#3178C6"
+  default_prompt: "Use $typescript-reviewer to review TypeScript/JavaScript changes."
+policy:
+  allow_implicit_invocation: true
